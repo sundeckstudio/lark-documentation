@@ -29,3 +29,39 @@ To show the agent inside a specific page, use the inline embed code from **Add t
 <Warning>
   Your website's domain must match the domain saved in **Organisation Settings** in Lark before the agent will load. Go to Organisation Settings, check the domain field, and make sure it matches your live site. The agent will not appear on localhost or staging URLs unless those domains are added separately.
 </Warning>
+
+## Troubleshooting Lark with Cache plugins
+
+<Note>
+  **Important:** Caching Plugins like FlyingPress, WP Rocket and LiteSpeed Cache can delay or rewrite scripts from other domains. When they do, they can drop the `data-key` from the Lark tag, so the widget may get blocked from loading. This often looks like Lark working when you're logged in as an admin but missing for visitors, because most caching plugins skip logged-in users.
+
+  The fix is to exclude Lark from script delay and deferral. Add this keyword to the exclusion lists:
+
+  `app.heylark.io`
+</Note>
+
+**FlyingPress**
+
+Go to CSS and JavaScript settings and add the keyword to both Delay All JavaScript, Edit exclusions, and Load Third-party Scripts on Interaction, Edit exclusions.
+
+**WP Rocket**
+
+Add it to the excluded files for Delay JavaScript Execution and for Load JavaScript Deferred.
+
+**LiteSpeed Cache**
+
+Add it to the JS excludes and the delayed or deferred JS excludes. Menu names change between versions, so look for the exclusion fields in the JavaScript section.
+
+If you use **Cloudflare Rocket Loader**, add `data-cfasync="false"` to the Lark script tag.
+
+**Clear every cache layer**
+
+After saving, purge your caching plugin first. Then purge your CDN, such as Cloudflare, because it can keep a copy of the old page for weeks. Skipping the CDN step is the most common reason the widget is still missing after a correct exclusion.
+
+**Check it worked**
+
+Open your site in a private window, **view the page source** and search for `heylark`. You should see `src="https://app.heylark.io/embed.js"` and your `data-key`.
+
+In **view page source** if you see `data-src` or `data-loading-method`, a plug-in is still rewriting the tag, so recheck the exclusion and the cache purge.
+
+If you feel stuck, we are here to help, drop us an email at [support@heylark.io](mailto:support@heylark.io) from the email address you are using Lark account with along with the website URL where you are trying to add Lark AI.
