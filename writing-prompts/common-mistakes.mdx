@@ -1,0 +1,100 @@
+---
+title: "Common mistakes"
+description: "Four prompt mistakes that cause wrong or inconsistent answers, and how to fix each one."
+keywords: ["common mistakes", "vague instructions", "name accuracy", "incomplete lists", "language mixing"]
+---
+
+<AccordionGroup>
+  <Accordion title="Being too vague" defaultOpen>
+    Vague instructions are interpreted loosely. The more specific the rule, the more reliably it is followed.
+
+    - **"Be professional"** means nothing in practice. Write: "Do not use slang, contractions or casual greetings like 'Hey'."
+    - **"Answer questions about our products"** is too open. Write what to do when the agent does not know, when to ask for contact details and when to offer a link.
+    - **"Try to keep answers short"** is often ignored. Write: "Never give more than 3 sentences unless the visitor explicitly asks for more detail."
+  </Accordion>
+
+  <Accordion title="Name accuracy">
+    The agent sees patterns and tries to make them consistent. This is usually helpful but becomes a problem with names.
+
+    If your products follow a pattern like "Brand X One", "Brand X Two" and "Brand X Three" and then one is just called "Edge", the agent will often rename "Edge" to "Brand X Edge" to match.
+
+    <Columns cols={2}>
+      <div>
+        **Without guidance**
+
+        ```text
+        Sees: "Tower One", "Tower Two", "Garden"
+        Outputs: "Tower One", "Tower Two", "Tower Garden"
+        ```
+      </div>
+      <div>
+        **With the name accuracy rule**
+
+        ```text
+        Sees: "Tower One", "Tower Two", "Garden"
+        Outputs: "Tower One", "Tower Two", "Garden"
+        ```
+      </div>
+    </Columns>
+
+    <Tip>
+    Add this to [Behavior instructions](/writing-prompts/behavior-instructions): "Use names exactly as written in the knowledge base. Never expand, prefix, shorten or modify a name, even if it seems inconsistent with other names."
+    </Tip>
+  </Accordion>
+
+  <Accordion title="Incomplete lists">
+    When a list of items is spread across several knowledge base entries, the agent sometimes loses count, especially when two items are similar. It may drop one silently or replace it with a placeholder like "and others".
+
+    <Columns cols={2}>
+      <div>
+        **What can happen**
+
+        ```text
+        Visitor: How many branches do you have?
+        Agent: We have 4 branches: A, B, C and other locations.
+        (There are actually 5. Branch D was dropped.)
+        ```
+      </div>
+      <div>
+        **With a master list and completeness rule**
+
+        ```text
+        Visitor: How many branches do you have?
+        Agent: We have 5 branches: A, B, C, D and E.
+        ```
+      </div>
+    </Columns>
+
+    Fix it in two places:
+
+    1. Add a [master list](/writing-prompts/knowledge-base-structure#add-a-master-list-for-enumerable-items) entry to the knowledge base with all items numbered.
+    2. Add to Behavior instructions: "When listing items, include every item. Never use placeholders. If unsure, say so explicitly."
+  </Accordion>
+
+  <Accordion title="Language mixing">
+    Even when the visitor writes in one language, the agent may switch to English for proper nouns, product names or technical terms unless told not to.
+
+    <Columns cols={2}>
+      <div>
+        **Without an explicit rule**
+
+        ```text
+        Visitor writes in Arabic.
+        Agent replies in Arabic, but product names, locations and links appear in English.
+        ```
+      </div>
+      <div>
+        **With an explicit language rule**
+
+        ```text
+        Visitor writes in Arabic.
+        Agent replies fully in Arabic, including product names (using the Arabic names from the knowledge base), locations and follow-up questions.
+        ```
+      </div>
+    </Columns>
+
+    <Tip>
+    In Behavior instructions, write: "Always respond in the same language as the visitor, including product names, locations and follow-up questions. Use the translated names provided in the knowledge base." In the knowledge base, put the official translation next to each name in parentheses.
+    </Tip>
+  </Accordion>
+</AccordionGroup>

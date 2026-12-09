@@ -1,0 +1,102 @@
+---
+title: "Knowledge base structure"
+description: "Structure knowledge base entries so your agent finds the right content and gets names and lists right."
+keywords: ["knowledge base", "master list", "bilingual", "entries", "structure"]
+---
+
+The knowledge base is not a document dump. The agent searches it every time a visitor asks something, and how you structure entries decides whether the right content gets found. For how to add sources, see [Knowledge base](/your-agent/knowledge-base).
+
+## Add a master list for enumerable items
+
+If your business has locations, products, services or team members the agent might be asked to list, add a dedicated master list entry. It contains only the names, numbered and complete. The agent uses it when asked "how many" or "what are all".
+
+<Columns cols={2}>
+  <div>
+    **Instead of**
+
+    ```text
+    Describing each location in a long block of text, hoping the agent can count them.
+    ```
+  </div>
+  <div>
+    **Write**
+
+    ```text
+    COMPLETE LIST OF LOCATIONS (do not add, remove or rename any):
+    1. Location Name One
+    2. Location Name Two
+    3. Location Name Three
+    4. Location Name Four
+    ```
+  </div>
+</Columns>
+
+<Note>
+When all details are mixed together, the agent may lose count or merge similar items. A clean numbered list removes that risk.
+</Note>
+
+## Make similar items explicitly distinct
+
+<Columns cols={2}>
+  <div>
+    **Instead of**
+
+    ```text
+    Writing "Product A" and "Product A Plus" as separate entries with no note distinguishing them.
+    ```
+  </div>
+  <div>
+    **Write**
+
+    ```text
+    Note: Product A and Product A Plus are two separate products. Product A is the original launch. Product A Plus is the newer version with extended features. Do not combine them.
+    ```
+  </div>
+</Columns>
+
+## Keep names consistent
+
+If your [behavior instructions](/writing-prompts/behavior-instructions) say to use names exactly as written in the knowledge base, make sure the knowledge base itself is consistent. If you spell a product name two ways in different entries, the agent will vary too.
+
+## Use the same structure for each entry
+
+For products, locations or services, use one pattern so the agent can reliably pull the right detail.
+
+```text Recommended structure per item
+Name (and translated name if applicable)
+One-line description
+Key features or facts
+Status (for example available, coming soon or sold out)
+Relevant links (brochure, sales page, info page)
+```
+
+## Include translated names for bilingual businesses
+
+<Columns cols={2}>
+  <div>
+    **Instead of**
+
+    ```text
+    Writing only the English name and expecting the agent to translate it.
+    ```
+  </div>
+  <div>
+    **Write**
+
+    ```text
+    Riverside Residences (ريفرسايد ريزيدنسز)
+    A waterfront development in the city centre...
+    ```
+  </div>
+</Columns>
+
+<Note>
+Machine translations of proper nouns are often wrong or inconsistent. Include the official translation directly so the agent uses the correct form.
+</Note>
+
+## What not to put in the knowledge base
+
+- Instructions on how to behave. These belong in [Behavior instructions](/writing-prompts/behavior-instructions).
+- Tone guidance. This belongs in [Tone and voice](/writing-prompts/tone-and-voice).
+- Speculative or outdated information. Only add facts you are confident are current.
+- Large unstructured blocks of marketing copy. Break them into focused entries.

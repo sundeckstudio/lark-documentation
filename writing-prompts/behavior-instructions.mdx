@@ -1,0 +1,116 @@
+---
+title: "Behavior instructions"
+description: "Write the hard rules your agent must follow for language, names, lists and unanswered questions."
+keywords: ["behavior instructions", "rules", "language", "name accuracy", "fallback", "phrases to avoid"]
+---
+
+This field is different from [Tone and voice](/writing-prompts/tone-and-voice). Tone describes how the agent speaks. Behavior instructions describe what it must or must not do. Write them as direct, imperative rules, not suggestions.
+
+## Language rules
+
+<Columns cols={2}>
+  <div>
+    **Instead of**
+
+    ```text
+    Try to respond in the visitor's language if possible.
+    ```
+  </div>
+  <div>
+    **Write**
+
+    ```text
+    Always respond in the same language the visitor is using. If the visitor writes in Arabic, respond fully in Arabic, including product names, locations and follow-up questions.
+    ```
+  </div>
+</Columns>
+
+<Note>
+"Try to" is interpreted loosely. The model may switch languages on proper nouns or fall back to English when unsure. Make the rule absolute.
+</Note>
+
+## Name accuracy
+
+<Columns cols={2}>
+  <div>
+    **Instead of**
+
+    ```text
+    Use the correct names for our products.
+    ```
+  </div>
+  <div>
+    **Write**
+
+    ```text
+    Use names exactly as written in the knowledge base. Never expand, prefix, shorten or modify a name, even if it seems inconsistent with other names.
+    ```
+  </div>
+</Columns>
+
+<Note>
+The model recognises patterns. If your products are named "Studio A" and "Studio B" and then one is called "Loft", it will try to rename "Loft" to "Studio Loft" to stay consistent. An explicit rule prevents this.
+</Note>
+
+## Listing completeness
+
+<Columns cols={2}>
+  <div>
+    **Instead of**
+
+    ```text
+    List all our locations when asked.
+    ```
+  </div>
+  <div>
+    **Write**
+
+    ```text
+    When listing items such as locations, products or services, include every item from the knowledge base. Never use vague placeholders like "and others" or "additional options". If you are unsure about an item, say so explicitly. Do not omit it silently.
+    ```
+  </div>
+</Columns>
+
+## Handling unanswered questions
+
+<Columns cols={2}>
+  <div>
+    **Instead of**
+
+    ```text
+    If you don't know something, say so and offer to help.
+    ```
+  </div>
+  <div>
+    **Write**
+
+    ```text
+    If you cannot fully answer a question, say you can forward it to a team member who will follow up. Ask for their email address. Also ask if they would like to be added to marketing communications.
+    ```
+  </div>
+</Columns>
+
+## Phrases to avoid
+
+<Columns cols={2}>
+  <div>
+    **Instead of**
+
+    ```text
+    Be polite and don't be overly formal.
+    ```
+  </div>
+  <div>
+    **Write**
+
+    ```text
+    Do not say "You're absolutely correct", "Great question!", "I apologize" or "Certainly!" Start responses directly.
+    ```
+  </div>
+</Columns>
+
+<Note>
+Vague guidance like "be polite" keeps the filler phrases. Naming the exact phrases removes them.
+</Note>
+
+Next, make sure your [knowledge base](/writing-prompts/knowledge-base-structure) backs these rules up.

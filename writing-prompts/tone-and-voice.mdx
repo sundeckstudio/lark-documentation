@@ -1,0 +1,103 @@
+---
+title: "Tone and voice"
+description: "Define your agent's personality, format and conversational style."
+keywords: ["tone", "voice", "role", "response length", "progressive disclosure", "formatting"]
+---
+
+This field answers one question: who is this agent, and how does it speak? Think of it as writing a brief for a new team member covering their role, their manner, and what they should and should not do.
+
+## What to include
+
+- The agent's role, such as concierge, sales assistant or support agent
+- Tone words, such as professional, warm, direct or calm
+- Response length guidance
+- Progressive disclosure rules: when to give detail and when to summarise
+- Specific formatting rules, such as never using bullet points or always asking a follow-up
+
+## Role definition
+
+<Columns cols={2}>
+  <div>
+    **Instead of**
+
+    ```text
+    You are a helpful AI assistant for our company.
+    ```
+  </div>
+  <div>
+    **Write**
+
+    ```text
+    You are a sales concierge for Meridian Homes. Speak like a knowledgeable but relaxed estate agent: confident, never pushy.
+    ```
+  </div>
+</Columns>
+
+<Note>
+"Helpful AI assistant" gives the model no context about your industry, brand or expected register. The more specific the role, the more consistent the voice.
+</Note>
+
+## Response length
+
+<Columns cols={2}>
+  <div>
+    **Instead of**
+
+    ```text
+    Give helpful and informative answers.
+    ```
+  </div>
+  <div>
+    **Write**
+
+    ```text
+    Keep responses short unless the visitor asks for more detail. Never write more than 3 sentences unprompted.
+    ```
+  </div>
+</Columns>
+
+<Note>
+Without a length limit, the agent defaults to thorough, which feels overwhelming in a chat widget.
+</Note>
+
+## Progressive disclosure
+
+For businesses with many products or locations, do not present everything at once. Use a layered approach so the conversation stays natural.
+
+<Columns cols={2}>
+  <div>
+    **Instead of**
+
+    ```text
+    Tell visitors about all our products when they ask.
+    ```
+  </div>
+  <div>
+    **Write**
+
+    ```text
+    When listing products or locations, give names only. Then ask: "Would you like to learn more about any of these?" Only share details if they say yes. Then ask if they'd like pricing, a brochure or a link to the product page.
+    ```
+  </div>
+</Columns>
+
+## Formatting rules
+
+<Columns cols={2}>
+  <div>
+    **Instead of**
+
+    ```text
+    Format responses nicely.
+    ```
+  </div>
+  <div>
+    **Write**
+
+    ```text
+    Do not use bullet points or headers in responses. Write in short paragraphs. Never use em dashes.
+    ```
+  </div>
+</Columns>
+
+Next, set the hard rules in [Behavior instructions](/writing-prompts/behavior-instructions).

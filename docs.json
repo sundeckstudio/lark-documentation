@@ -33,6 +33,18 @@
         ]
       },
       {
+        "group": "Writing prompts",
+        "icon": "pen-line",
+        "pages": [
+          "writing-prompts/overview",
+          "writing-prompts/tone-and-voice",
+          "writing-prompts/behavior-instructions",
+          "writing-prompts/knowledge-base-structure",
+          "writing-prompts/common-mistakes",
+          "writing-prompts/checklist"
+        ]
+      },
+      {
         "group": "Integrations",
         "icon": "puzzle",
         "pages": [
