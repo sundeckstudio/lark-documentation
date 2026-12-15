@@ -3,7 +3,7 @@ title: "Privacy Policy"
 description: "How Lark collects, uses, and protects your data."
 ---
 
-*Last updated: 11 November 2026*
+*Last updated: 15 December 2026*
 
 This policy applies to all Lark-operated domains, including **heylark.io** (our marketing website), **app.heylark.io** (the Lark application), and **docs.heylark.io** (our documentation site).
 
@@ -41,7 +41,9 @@ Where required by law, cookies set by Google Analytics and Microsoft Clarity are
 
 ### Creating an account
 
-When you sign up for Lark we collect your name, work email address, and a password. During onboarding we also collect your organisation name, website, location, company size, preferred agent tone, and reply-length preference. If you subscribe to a paid plan, we collect the billing details needed to invoice you, processed by Stripe on our behalf.
+When you sign up for Lark we collect your name, work email address, and a password. During onboarding we also collect your organisation name, website, location, company size, industry, preferred agent tone, and reply-length preference. If you subscribe to a paid plan, we collect the billing details needed to invoice you, processed by Stripe on our behalf.
+
+We may email account holders about Lark's own products and offers. You can turn this off in your account settings, unsubscribe from any email, or email [support@heylark.io](mailto:support@heylark.io).
 
 ### Using the Lark dashboard
 
@@ -90,6 +92,7 @@ If you used a Lark-powered chat agent on another business's website and want to 
 | Processing visitor data through embedded agents on behalf of customers | Processing under contract with the controller (GDPR Art. 28) |
 | Analytics on heylark.io (understanding site traffic and improving the marketing site) | Legitimate interests (GDPR Art. 6(1)(f)) where analytics are non-identifying aggregates; Consent (GDPR Art. 6(1)(a)) for cookies that track individual behaviour |
 | Advertising measurement and targeting on heylark.io | Consent (GDPR Art. 6(1)(a)); only applied after you accept through the cookie notice |
+| Emailing account holders about Lark's own products and offers | Legitimate interests (GDPR Art. 6(1)(f)); you can opt out at any time |
 
 For visitors interacting with an embedded agent, the lawful basis is determined by the customer who deployed it, not by Lark.
 
@@ -111,6 +114,8 @@ We share personal data only as described below. We do not sell personal data, an
 | Resend | Transactional email delivery | United States |
 | Composio | Integration connectivity | United States |
 | Upstash | Redis caching | United States |
+| Sentry | Error tracking and performance monitoring | Germany |
+| Cloudflare | Domain management and Bot protection at signup and sign-in | Global |
 
 Each sub-processor is bound by a data processing agreement. We do not add a sub-processor without a contract that requires it to meet the same obligations we carry.
 
@@ -136,14 +141,16 @@ To ask which safeguard applies to a specific transfer, email [info@heylark.io](m
 
 | Data | Retention |
 | --- | --- |
-| Account information (name, email, settings) | Until you delete your account |
+| Account information (name, email, settings) | Until 30 days after your trial or paid plan ends, or immediately if you delete your account |
 | Billing and invoicing records | For the period required by applicable accounting and tax law |
-| Conversation transcripts | Automatically deleted based on plan tier: 14 days (Trial), 30 days (Starter), 365 days (Pro/Enterprise) |
+| Conversation transcripts | Automatically deleted based on plan tier: 14 days (Trial), 30 days (Starter), 365 days (Pro/Enterprise). After a paid plan ends, remaining transcripts are deleted with your account data 30 days later. |
 | Contact and lead details collected through agents | Retained on the customer's behalf until deleted by the customer or on account closure |
 | Analytics event data (country, page, browser, device, language) | Retained within the customer's analytics window; deleted on account closure |
-| Organisation data after deletion | Soft-deleted and restorable for 30 days; permanently purged on day 30 |
-| Account data after trial expiry | Permanently deleted 30 days after a trial expires with no paid plan activated |
+| Organisation data after deletion | Soft-deleted and restorable for 15 days; then permanently purged |
+| Account data after a trial expires or a paid plan ends | Permanently deleted 30 days later |
 | Server logs | Up to 12 months |
+| Email, sign-up, trial and plan dates, last plan, marketing preference | 24 months after your trial or plan ends; not kept if you delete your account |
+|  |  |
 
 We do not store IP addresses at any point. Country is derived from the IP address at request time and only the two-letter country code is written to the database.
 
@@ -193,11 +200,11 @@ The following table maps our data to CCPA categories and their retention periods
 
 | CCPA Category | Examples | Retention |
 | --- | --- | --- |
-| Identifiers | Name, email address, account credentials | Until account deletion |
-| Commercial information | Billing records, subscription history, invoices | For the period required by applicable accounting and tax law |
+| Identifiers | Name, email address, account credentials | Until 30 days after your trial or plan ends (email address: up to 24 months) |
+| Commercial information | Billing records, subscription history, invoices | Billing records as required by law; plan dates up to 24 months |
 | Internet or other electronic network activity | Conversation transcripts, page URL, session identifiers | Conversation transcripts deleted per plan tier (14 / 30 / 365 days); other activity deleted on account closure |
 | Geolocation data | Country (two-letter code derived at request time; IP address never stored) | Retained within the customer's analytics window; deleted on account closure |
-| Inferences drawn from personal information | Agent tone preferences, reply-length settings set during onboarding | Until account deletion |
+| Inferences drawn from personal information | Agent tone preferences, reply-length settings set during onboarding | Until your account data is deleted |
 | Sensory data | None collected | — |
 | Professional or employment-related information | Organisation name, company size, industry | Until account deletion |
 
