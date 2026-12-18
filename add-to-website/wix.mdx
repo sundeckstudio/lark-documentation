@@ -1,27 +1,53 @@
 ---
 title: "Wix"
-description: "Add the Lark AI agent to your Wix site easily."
+description: "How to add AI chatbot Lark to Wix website"
 ---
 
-Wix supports custom code through its **Custom Code** settings, available on paid plans.
+Lark has official Wix app ([https://wix.to/eS3aLEr](https://wix.to/eS3aLEr))
 
-## Before you start
+## What you'll need before starting
 
-- Your Lark agent is live and your organisation domain is saved in Organisation settings.
-- You have a Wix paid plan. Custom code injection requires a connected domain.
+1. An account with Wix and a Wix website where you want to add Lark AI Chatbot
+2. An account on Lark. Create one from [https://app.heylark.io/](https://app.heylark.io/)
 
-## Get your embed script
+## Method 1: Using Lark's official Wix App (Recommended)
+
+### Steps to adding your Lark AI Chatbot to Wix website
+
+1. Go to your Wix site editor, then go to Apps.
+2. Search or Lark AI chatbot or if you don't see it, simply use the direct link to Lark official Wix app [https://wix.to/eS3aLEr](https://wix.to/eS3aLEr)
+3. Add the app to your Wix site
+4. Go to Lark dashboard [https://app.heylark.io/](https://app.heylark.io/) (if you don't have an account create one)
+5. Make sure you have added your Wix website domain in Lark dashboard in Organization settings [https://app.heylark.io/organisation](https://app.heylark.io/organisation)
+6. In Lark dashboard, side menu, go to Agent > Add to site ([https://app.heylark.io/agent/add-to-site](https://app.heylark.io/agent/add-to-site)) then go to Wix tab
+7. Copy the key from here. Then go back to Wix where you installed the Lark app, paste the key there
+8. Click the Activate button
+
+Your Lark agent will start appearing on your Wix site now.
+
+For all agent training, adding knowledge base, see analytics of your Lark AI agent usage, check these in Lark Dashboard.
+
+If you need help, simply reach out to us on [support@heylark.io](mailto:support@heylark.io)
+
+## Method 2: Add Lark script manually in your Wix site
+
+### Get your embed script
 
 In your Lark dashboard open **Add to site** and copy the floating button script.
 
-## Add the script to Wix
+### Add the script to Wix
 
 In your Wix dashboard go to **Settings → Custom Code**. Click **Add Custom Code**, paste your Lark script, set the placement to **Body - end**, choose whether to apply it to all pages or specific ones, and save. Publish your site for the change to go live.
 
-## Inline embed
+### Inline embed
 
 To show the agent inside a specific section of a page, add an **HTML iframe** element from the Wix editor's **Embed** menu, paste the inline embed code from **Add to site** into it, and resize the element to fit.
 
+### Please make sure
+
+1. Your Lark agent is live and your organisation domain is saved in Organisation settings.
+2. You have a Wix paid plan. Custom code injection requires a connected domain.
+
 <Warning>
-  Your website's domain must match the domain saved in **Organisation Settings** in Lark before the agent will load. Go to Organisation Settings, check the domain field, and make sure it matches your live site. Use your connected domain — the agent will not appear on `.wixsite.com` preview URLs.
+  Your website's domain must match the domain saved in **Organisation Settings** in Lark before the agent will load. Go to Organisation Settings, check the domain field, and make sure it matches your live site.
 </Warning>
