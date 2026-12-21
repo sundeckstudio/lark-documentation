@@ -9,18 +9,29 @@ Adding Lark to Shopify takes one script tag added through your theme editor. It 
 
 - Your Lark agent is live and your organisation domain is saved in Organisation settings.
 - You have access to your Shopify theme editor.
+- Shopify integration requires Lark Pro account, ensure you are on Pro tier.
 
 ## Get your embed script
 
-In your Lark dashboard open **Add to site** and copy the floating button script.
+In your Lark dashboard open [Add to site](https://app.heylark.io/agent/add-to-site) and copy the floating button script.
 
 ## Add the script to Shopify
 
-In your Shopify admin go to **Online Store → Themes**. Click **Actions → Edit code** on your active theme. Open `theme.liquid` from the file list, find the closing `</body>` tag near the bottom of the file, paste your Lark script just before it, and save. The agent will appear on every page of your store.
+- In your Shopify admin go to **Online Store → Themes**.
+- On your active Shopify theme, you'll see **Edit theme** button, next to it will be three dots (••• ) action button that opens a popup menu, click **Edit Code** option in this menu. _(See Figure 1 Screenshot below)_
+- This opens the theme editor, in left sidebar under Layout, Select `theme.liquid`from the file list _(See Figure 2 screenshot : theme.liquid file)_ , find the closing `</body>` tag near the bottom of the file, paste your Lark script just before it, and save. The agent will appear on every page of your store.
 
-## Inline embed
+## Enable Shopify integration in Lark dashboard
 
-To show the agent on a specific page such as your contact or FAQ page, use the inline embed code from **Add to site**. In the Shopify theme editor, add a **Custom HTML** section to that page and paste the inline code into it.
+Enable Shopify integration from the Integrations page in Lark Dashboard (Integrations and Tools > Integrations > Shopify) click Connect. Then simply paste your Shopify domain and follow the steps.
+
+<Frame caption="Figure 1 : Edit Code">
+  ![Screenshot 2026 12 21 At 1 14 04 PM](/images/Screenshot-2026-12-21-at-1.14.04-PM.png "Screenshot 2026 12 21 At 1 14 04 PM")
+</Frame>
+
+<Frame caption="Figure 2 : theme.liquid file">
+  ![Image](/images/image-3.png "Image")
+</Frame>
 
 <Warning>
   Your website's domain must match the domain saved in **Organisation Settings** in Lark before the agent will load. Go to Organisation Settings, check the domain field, and make sure it matches your live Shopify domain or custom domain. The agent will not appear on Shopify preview URLs.
